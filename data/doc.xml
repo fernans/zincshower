@@ -1,0 +1,512 @@
+<formacmds>
+	<init>
+		<debug show="false" />
+		<preload type="model" id="1" file="data/tarjeta.stk" model="tarjetaSinMarcoRedonda" />
+		<preload type="texture" id="precarga" file="data/precarga.jpg" ext="jpg" />
+		<preload type="texture" id="01" file="data/01.jpg" ext="jpg" />
+		<preload type="texture" id="02" file="data/02.jpg" ext="jpg" />
+		<preload type="texture" id="03" file="data/03.jpg" ext="jpg" />
+		<preload type="texture" id="04" file="data/04.jpg" ext="jpg" />
+		<preload type="texture" id="05" file="data/05.jpg" ext="jpg" />
+		<preload type="texture" id="11" file="data/06.jpg" ext="jpg" />
+		<preload type="texture" id="12" file="data/07.jpg" ext="jpg" />
+		<preload type="texture" id="13" file="data/08.jpg" ext="jpg" />
+		<preload type="texture" id="14" file="data/09.jpg" ext="jpg" />
+		<preload type="texture" id="21" file="data/10.jpg" ext="jpg" />
+		<preload type="texture" id="22" file="data/11.jpg" ext="jpg" />
+		<preload type="texture" id="23" file="data/12.jpg" ext="jpg" />
+		<preload type="texture" id="31" file="data/13.jpg" ext="jpg" />
+		<preload type="texture" id="32" file="data/14.jpg" ext="jpg" />
+		<preload type="texture" id="33" file="data/15.jpg" ext="jpg" />
+
+		<2d_create id="precarga" />
+		<2d_set_texture id="precarga" texture="precarga" />
+
+		<loadscn scene="blanco" />
+		<posibles_escenas nombres="blanco, azul, rojo, verde, amarillo, violeta, naranja" />
+		<setScaleFactor value="0.008" />
+		<setcamera cam_tag="_camera" />
+
+		<set id="angulo" value="20" />
+		<set id="lateral" value="-2" />
+		<set id="retroceder" value="-10" />
+		<set id="avanzar" value="10" />
+		<set id="miniretroceder" value="-5" />
+		<set id="miniavanzar" value="5" />
+		<set id="giro" value="90" />
+		<set id="espera" value="1" />
+		<set id="esperaFundido" value="2" />
+
+		<-camerafov value="45" />
+		<-fxMotionBlur value="0.9" />
+		<-fxBloom value="1" limit="0" color="1" />
+		<-fxDepthBlur value="0.5" min="1" max="30" noVaConAntialias />
+		<-fxFog value="1" near="0" r="1" g="0.5" b="0" noVaNiEnelEditor />
+		<-fxColorContrast value="1" />
+		<-fxColorAmbient r="1" g="0.5" b="0.5" />
+		<-fxColorSaturation value="1" r="1" g="0.5" b="0.5" />
+		<-fxMonocromo value="1" r="1" g="1" b="0" />
+
+		<cameragoto place="5" mode="set" />
+		<load />
+
+		<!-- crear diapos 0
+			<create id="01" />
+			<alpha id="01" level="0" mode="set" />
+			<set_model id="01" model="1" />
+			<set_texture id="01" texture="01" />
+			<create id="02" />
+			<alpha id="02" level="0" mode="set" />
+			<set_model id="02" model="1" />
+			<set_texture id="02" texture="02" />
+			<create id="03" />
+			<alpha id="03" level="0" mode="set" />
+			<set_model id="03" model="1" />
+			<set_texture id="03" texture="03" />
+			<create id="04" />
+			<alpha id="04" level="0" mode="set" />
+			<set_model id="04" model="1" />
+			<set_texture id="04" texture="04" />
+			<create id="05" />
+			<alpha id="05" level="0" mode="set" />
+			<set_model id="05" model="1" />
+			<set_texture id="05" texture="05" />
+		-->
+		<!-- crear diapos 1
+			<create id="11" />
+			<alpha id="11" level="0" mode="set" />
+			<set_model id="11" model="1" />
+			<set_texture id="11" texture="11" />
+			<create id="12" />
+			<alpha id="12" level="0" mode="set" />
+			<set_model id="12" model="1" />
+			<set_texture id="12" texture="12" />
+			<create id="13" />
+			<alpha id="13" level="0" mode="set" />
+			<set_model id="13" model="1" />
+			<set_texture id="13" texture="13" />
+			<create id="14" />
+			<alpha id="14" level="0" mode="set" />
+			<set_model id="14" model="1" />
+			<set_texture id="14" texture="14" />
+			<create id="15" />
+			<alpha id="15" level="0" mode="set" />
+			<set_model id="15" model="1" />
+			<set_texture id="15" texture="15" />
+			<create id="16" />
+			<alpha id="16" level="0" mode="set" />
+			<set_model id="16" model="1" />
+			<set_texture id="16" texture="16" />
+			<create id="17" />
+			<alpha id="17" level="0" mode="set" />
+			<set_model id="17" model="1" />
+			<set_texture id="17" texture="17" />
+		-->
+		<!-- crear diapos  2
+			<create id="21" />
+			<alpha id="21" level="0" mode="set" />
+			<set_model id="21" model="1" />
+			<set_texture id="21" texture="21" />
+			<create id="22" />
+			<alpha id="22" level="0" mode="set" />
+			<set_model id="22" model="1" />
+			<set_texture id="22" texture="22" />
+			<create id="23" />
+			<alpha id="23" level="0" mode="set" />
+			<set_model id="23" model="1" />
+			<set_texture id="23" texture="23" />
+		-->
+		<!-- crear diapos 3
+			<create id="31" />
+			<alpha id="31" level="0" mode="set" />
+			<set_model id="31" model="1" />
+			<set_texture id="31" texture="31" />
+			<create id="32" />
+			<alpha id="32" level="0" mode="set" />
+			<set_model id="32" model="1" />
+			<set_texture id="32" texture="32" />
+			<create id="33" />
+			<alpha id="33" level="0" mode="set" />
+			<set_model id="33" model="1" />
+			<set_texture id="33" texture="33" />
+		-->
+
+		<delay value="$espera" />
+		<2d_delete_all />
+		<goto block="0" slide="0" />
+	</init>
+	<blocks>
+		
+	   <block> <!-- BLOQUE 0  Windows Vista : Place 5 -->
+              	<init>
+
+		<!-- creadas en init -->
+			<delay value="$esperaFundido" />
+			<delete_all />
+			<create id="01" />
+			<alpha id="01" level="0" mode="set" />
+			<set_model id="01" model="1" />
+			<set_texture id="01" texture="01" />
+			<create id="02" />
+			<alpha id="02" level="0" mode="set" />
+			<set_model id="02" model="1" />
+			<set_texture id="02" texture="02" />
+			<create id="03" />
+			<alpha id="03" level="0" mode="set" />
+			<set_model id="03" model="1" />
+			<set_texture id="03" texture="03" />
+			<create id="04" />
+			<alpha id="04" level="0" mode="set" />
+			<set_model id="04" model="1" />
+			<set_texture id="04" texture="04" />
+			<create id="05" />
+			<alpha id="05" level="0" mode="set" />
+			<set_model id="05" model="1" />
+			<set_texture id="05" texture="05" />
+		<!-- -->
+			<cameragoto place="5" />
+				<set_position id="01" target="_p5c" mode="set"/>
+				<move id="01" x="$lateral" mode="set" />
+				<rotate id="01" x="0" y="$angulo" z="0" mode="set" />
+				<set_position id="02" target="_p5c" mode="set"/>	
+				<move id="02" x="$lateral" mode="set" />
+				<rotate id="02" x="0" y="$angulo" z="0" mode="set" />
+				<move id="02" x="0" y="0" z="$avanzar" />	
+				<set_position id="03" target="_p5c" mode="set"/>	
+				<move id="03" x="$lateral" mode="set" />
+				<rotate id="03" x="0" y="$angulo" z="0" mode="set" />
+				<move id="03" x="0" y="0" z="$avanzar" />	
+				<move id="03" x="0" y="0" z="$avanzar" />	
+				<set_position id="04" target="_p5c" mode="set"/>	
+				<move id="04" x="$lateral" mode="set" />
+				<rotate id="04" x="0" y="$angulo" z="0" mode="set" />
+				<move id="04" x="0" y="0" z="$avanzar" />	
+				<move id="04" x="0" y="0" z="$avanzar" />
+				<move id="04" x="0" y="0" z="$avanzar" />
+				<set_position id="05" target="_p5c" mode="set"/>	
+				<move id="05" x="$lateral" mode="set" />
+				<rotate id="05" x="0" y="$angulo" z="0" mode="set" />
+				<move id="05" x="0" y="0" z="$avanzar" />	
+				<move id="05" x="0" y="0" z="$avanzar" />
+				<move id="05" x="0" y="0" z="$avanzar" />	
+				<move id="05" x="0" y="0" z="$avanzar" />
+			<alpha id="01" level="1" />
+			<camerarotate y="0" />
+	      	</init>
+	      	<slides>
+			<slide>
+				<rollback>
+					<move id="01" x="0" y="0" z="$avanzar" />
+					<move id="02" x="0" y="0" z="$avanzar" />
+					<move id="03" x="0" y="0" z="$avanzar" />
+					<move id="04" x="0" y="0" z="$avanzar" />
+					<move id="05" x="0" y="0" z="$avanzar" />
+					<alpha id="02" level="0" />
+				</rollback>
+			</slide>
+			<slide>
+				<move id="01" x="0" y="0" z="$retroceder" />
+				<move id="02" x="0" y="0" z="$retroceder" />
+				<move id="03" x="0" y="0" z="$retroceder" />
+				<move id="04" x="0" y="0" z="$retroceder" />
+				<move id="05" x="0" y="0" z="$retroceder" />
+				<alpha id="02" level="1" />
+				<rollback>
+					<move id="01" x="0" y="0" z="$avanzar" />
+					<move id="02" x="0" y="0" z="$avanzar" />
+					<move id="03" x="0" y="0" z="$avanzar" />
+					<move id="04" x="0" y="0" z="$avanzar" />
+					<move id="05" x="0" y="0" z="$avanzar" />
+					<alpha id="03" level="0" />
+				</rollback>
+			</slide>
+			<slide>
+				<move id="01" x="0" y="0" z="$retroceder" />
+				<move id="02" x="0" y="0" z="$retroceder" />
+				<move id="03" x="0" y="0" z="$retroceder" />
+				<move id="04" x="0" y="0" z="$retroceder" />
+				<move id="05" x="0" y="0" z="$retroceder" />
+				<alpha id="03" level="1" />
+				<rollback>
+					<move id="01" x="0" y="0" z="$avanzar" />
+					<move id="02" x="0" y="0" z="$avanzar" />
+					<move id="03" x="0" y="0" z="$avanzar" />
+					<move id="04" x="0" y="0" z="$avanzar" />
+					<move id="05" x="0" y="0" z="$avanzar" />
+					<alpha id="04" level="0" />
+				</rollback>
+			</slide>
+			<slide>
+				<move id="01" x="0" y="0" z="$retroceder" />
+				<move id="02" x="0" y="0" z="$retroceder" />
+				<move id="03" x="0" y="0" z="$retroceder" />
+				<move id="04" x="0" y="0" z="$retroceder" />
+				<move id="05" x="0" y="0" z="$retroceder" />
+				<alpha id="04" level="1" />
+				<rollback>
+					<move id="01" x="0" y="0" z="$avanzar" />
+					<move id="02" x="0" y="0" z="$avanzar" />
+					<move id="03" x="0" y="0" z="$avanzar" />
+					<move id="04" x="0" y="0" z="$avanzar" />
+					<move id="05" x="0" y="0" z="$avanzar" />
+					<alpha id="05" level="0" />
+				</rollback>
+			</slide>
+			<slide>
+				<move id="01" x="0" y="0" z="$retroceder" />
+				<move id="02" x="0" y="0" z="$retroceder" />
+				<move id="03" x="0" y="0" z="$retroceder" />
+				<move id="04" x="0" y="0" z="$retroceder" />
+				<move id="05" x="0" y="0" z="$retroceder" />
+				<alpha id="05" level="1" />
+			</slide>
+		</slides>
+		<end>
+			<camerareset />
+			<alpha id="01" level="0" />
+			<alpha id="02" level="0" />
+			<alpha id="03" level="0" />
+			<alpha id="04" level="0" />
+			<alpha id="05" level="0" />
+		</end>
+	   </block>
+
+	<block> <!--   BLOQUE 1   Carrousel Movistar : Place 3 -->
+              	<init>
+		<!-- creadas en init -->
+			<delay value="$esperaFundido" />
+			<delete_all />
+			<create id="11" />
+			<alpha id="11" level="0" mode="set" />
+			<set_model id="11" model="1" />
+			<set_texture id="11" texture="11" />
+			<create id="12" />
+			<alpha id="12" level="0" mode="set" />
+			<set_model id="12" model="1" />
+			<set_texture id="12" texture="12" />
+			<create id="13" />
+			<alpha id="13" level="0" mode="set" />
+			<set_model id="13" model="1" />
+			<set_texture id="13" texture="13" />
+			<create id="14" />
+			<alpha id="14" level="0" mode="set" />
+			<set_model id="14" model="1" />
+			<set_texture id="14" texture="14" />
+			<create id="15" />
+			<alpha id="15" level="0" mode="set" />
+			<set_model id="15" model="1" />
+			<set_texture id="15" texture="15" />
+			<create id="16" />
+			<alpha id="16" level="0" mode="set" />
+			<set_model id="16" model="1" />
+			<set_texture id="16" texture="16" />
+			<create id="17" />
+			<alpha id="17" level="0" mode="set" />
+			<set_model id="17" model="1" />
+			<set_texture id="17" texture="17" />
+		<!-- -->
+			<cameragoto place="3" />
+				<set_position id="11" target="_p3c" mode="set" />
+				<set_position id="12" target="_p3r" mode="set" />
+				<set_position id="13" target="_p3r" mode="set" />
+				  <move id="13" z="$miniretroceder" mode="set" />
+				<set_position id="14" target="_p3r" mode="set" />
+				  <move id="14" z="$miniretroceder" mode="set" />
+				  <move id="14" z="$miniretroceder" mode="set" />
+				<alpha id="11" level="1" />
+				<alpha id="12" level="1" />
+				<alpha id="13" level="1" />
+				<alpha id="14" level="1" />
+	      	</init>
+		<slides>
+			<slide id=1>
+				<rollback>
+					<set_position id="11" target="_p3c" />	
+					<set_position id="12" target="_p3r" />
+					<move id="13" z="$miniretroceder" />
+					<move id="14" z="$miniretroceder" />
+				</rollback>
+			</slide>
+			<slide id=2>
+				<set_position id="11" target="_p3l" />
+				<set_position id="12" target="_p3c" />
+				<move id="13" z="$miniavanzar" />
+				<move id="14" z="$miniavanzar" />
+				<rollback>
+					<move id="11" z="$miniavanzar" />
+					<set_position id="12" target="_p3c" />	
+					<set_position id="13" target="_p3r" />
+					<move id="14" z="$miniretroceder" />
+				</rollback>
+			</slide>
+			<slide id=3>
+				<move id="11" z="$miniretroceder" />
+				<set_position id="12" target="_p3l" />
+				<set_position id="13" target="_p3c" />
+				<move id="14" z="$miniavanzar" />
+				<rollback>
+					<move id="11" z="$miniavanzar" />
+					<move id="12" z="$miniavanzar" />
+					<set_position id="13" target="_p3c" />	
+					<set_position id="14" target="_p3r" />
+				</rollback>
+			</slide>
+			<slide id=4>
+				<move id="11" z="$miniretroceder" />
+				<move id="12" z="$miniretroceder" />
+				<set_position id="13" target="_p3l" />
+				<set_position id="14" target="_p3c" />
+			</slide>
+	     	</slides>
+		<end>
+			<camerareset />
+			<alpha id="11" level="0" />
+			<alpha id="12" level="0" />
+			<alpha id="13" level="0" />
+			<alpha id="14" level="0" />
+		</end>
+	</block>
+
+	   <block> <!--   BLOQUE 2  Windows Vista : Place 2-->
+              	<init>
+		<!-- creadas en init -->
+			<delay value="$esperaFundido" />
+			<delete_all />
+			<create id="21" />
+			<alpha id="21" level="0" mode="set" />
+			<set_model id="21" model="1" />
+			<set_texture id="21" texture="21" />
+			<create id="22" />
+			<alpha id="22" level="0" mode="set" />
+			<set_model id="22" model="1" />
+			<set_texture id="22" texture="22" />
+			<create id="23" />
+			<alpha id="23" level="0" mode="set" />
+			<set_model id="23" model="1" />
+			<set_texture id="23" texture="23" />
+		<!-- -->
+			<cameragoto place="2" />
+				<set_position id="21" target="_p2c" mode="set"/>
+				<move id="21" x="$lateral" mode="set" />
+				<rotate id="21" x="0" y="$angulo" z="0" mode="set" />
+				<set_position id="22" target="_p2c" mode="set"/>	
+				<move id="22" x="$lateral" mode="set" />
+				<rotate id="22" x="0" y="$angulo" z="0" mode="set" />
+				<move id="22" x="0" y="0" z="$avanzar" />	
+				<set_position id="23" target="_p2c" mode="set"/>	
+				<move id="23" x="$lateral" mode="set" />
+				<rotate id="23" x="0" y="$angulo" z="0" mode="set" />
+				<move id="23" x="0" y="0" z="$avanzar" />	
+				<move id="23" x="0" y="0" z="$avanzar" />	
+				<alpha id="21" level="1" />
+			<camerarotate y="0" />
+	      	</init>
+	      	<slides>
+			<slide>
+				<rollback>
+					<move id="21" x="0" y="0" z="$avanzar" />
+					<move id="22" x="0" y="0" z="$avanzar" />
+					<move id="23" x="0" y="0" z="$avanzar" />
+					<alpha id="22" level="0" />
+				</rollback>
+			</slide>
+			<slide>
+				<move id="21" x="0" y="0" z="$retroceder" />
+				<move id="22" x="0" y="0" z="$retroceder" />
+				<move id="23" x="0" y="0" z="$retroceder" />
+				<alpha id="22" level="1" />
+				<rollback>
+					<move id="21" x="0" y="0" z="$avanzar" />
+					<move id="22" x="0" y="0" z="$avanzar" />
+					<move id="23" x="0" y="0" z="$avanzar" />
+					<alpha id="23" level="0" />
+				</rollback>
+			</slide>
+			<slide>
+				<move id="21" x="0" y="0" z="$retroceder" />
+				<move id="22" x="0" y="0" z="$retroceder" />
+				<move id="23" x="0" y="0" z="$retroceder" />
+				<alpha id="23" level="1" />
+			</slide>
+		</slides>
+		<end>
+			<camerareset />
+			<alpha id="21" level="0" />
+			<alpha id="22" level="0" />
+			<alpha id="23" level="0" />
+		</end>
+	</block>
+		
+	<block> <!--   BLOQUE 3   Carrousel Movistar : Place 6 -->
+              	<init>
+		<!-- creadas en init -->
+			<delay value="$esperaFundido" />
+			<delete_all />
+			<create id="31" />
+			<alpha id="31" level="0" mode="set" />
+			<set_model id="31" model="1" />
+			<set_texture id="31" texture="31" />
+			<create id="32" />
+			<alpha id="32" level="0" mode="set" />
+			<set_model id="32" model="1" />
+			<set_texture id="32" texture="32" />
+			<create id="33" />
+			<alpha id="33" level="0" mode="set" />
+			<set_model id="33" model="1" />
+			<set_texture id="33" texture="33" />
+		<!-- -->
+			<cameragoto place="6" />
+				<set_position id="31" target="_p6c" mode="set" />
+				<set_position id="32" target="_p6r" mode="set" />
+				<set_position id="33" target="_p6r" mode="set" />
+				<move id="33" z="$miniretroceder" mode="set" />
+				<alpha id="31" level="1" />
+				<alpha id="32" level="1" />
+				<alpha id="33" level="1" />
+	      	</init>
+		<slides>
+			<slide>
+				<rollback>
+					<set_position id="31" target="_p6c" />	
+					<set_position id="32" target="_p6r" />
+					<move id="33" z="$miniretroceder" />
+				</rollback>
+			</slide>
+			<slide>
+				<set_position id="31" target="_p6l" />
+				<set_position id="32" target="_p6c" />
+				<move id="33" z="$miniavanzar" />
+				<rollback>
+					<move id="31" z="$miniavanzar" />
+					<set_position id="32" target="_p6c" />	
+					<set_position id="33" target="_p6r" />
+				</rollback>
+			</slide>
+			<slide>
+				<move id="31" z="$miniretroceder" />
+				<set_position id="32" target="_p6l" />
+				<set_position id="33" target="_p6c" />
+			</slide>
+	     	</slides>
+		<end>
+			<camerareset />
+			<alpha id="31" level="0" />
+			<alpha id="32" level="0" />
+			<alpha id="33" level="0" />
+		</end>
+	</block>
+	
+	   <block> <!--  LOOP : Goto inicio -->
+		<init>
+			<goto block="0" slide="0" />
+		</init>
+		<slides>
+		</slides>
+		<end>
+		</end>
+	   </block>
+		
+	</blocks>
+	<end>
+	</end>
+</formacmds>

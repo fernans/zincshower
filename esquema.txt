@@ -1,0 +1,14 @@
+Escaleta de diapositivas para presentación Zincshower:
+
+Entorno ciudad:
+
+Bloque 0: 1 diapositiva (place 5)
+
+Bloque 1: 7 diapositivas Efecto Moviestar (place 3)
+
+Bloque 2: 3 diapositivas Efecto Windows vista (place 2)
+
+Bloque 3: 3 diapositivas Efecto Moviestar (place 6)
+
+Moviestar = acordeon a la derecha, frontal, pasando a acordeon a la izquierda
+Windows Vista = frontal, se retira hacia atras, formando acoreon detras
