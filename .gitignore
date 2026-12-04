@@ -1,0 +1,21 @@
+# Runtime logs and local crash/runtime output
+S3DClient.log
+*.log
+
+# Windows thumbnail cache
+Thumbs.db
+data/Thumbs.db
+
+# Engine cache directories
+4f7c5ffb/Cache/
+4ff213f6/Cache/
+
+# Local backups and duplicate project archives (kept outside the public repo)
+zincshower.rar
+Forma Ciudad No capture.rar
+data/data.rar
+data/doc - copia.xml
+
+# Other duplicate/backup names, if they reappear
+Copia de */
+Backup_old/
